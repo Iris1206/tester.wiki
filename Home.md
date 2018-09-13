@@ -1,8 +1,4 @@
 Welcome to the tester wiki!
+#aa
+*a
 
-Sidebar.md
-サイドバーです
-
-
-Footer.md
-フッターです
