@@ -1,8 +1,8 @@
 Welcome to the tester wiki!
 
-_Sidebar.md
+Sidebar.md
 サイドバーです
 
 
-_Footer.md
+Footer.md
 フッターです
